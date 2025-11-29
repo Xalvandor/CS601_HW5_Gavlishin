@@ -1,0 +1,10 @@
+[
+  {
+    "sku": "apple-01",
+    "name": "Apple",
+    "qty": 20,
+    "price": 1.99,
+    "description": "A honey crisp apple",
+    "image":
+  }
+]
