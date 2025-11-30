@@ -1,25 +1,26 @@
 import React from 'react';
-//import {BrowserRouter, Routes, Route} from "react-router-dom";
-import Layout from './layouts/Layout';
 import Home from './pages/Home';
-import Header from './components/Header';
 import './App.css';
+/*
+import {BrowserRouter, Routes, Route} from "react-router-dom";
+import Layout from './layouts/Layout';
+import Header from './components/Header';
+
+ */
 
 function App() {
   return (
       <Home />
 
-      /*
-    <BrowserRouter>
-      <Routes>
-        <Route path={'/'} element={<Layout />}>
-          <Route index element={<Home />} />
+    /*
+        <BrowserRouter>
+            <Routes>
+                <Route index element={<Home />} />
+            </Routes>
+        </BrowserRouter>
+    */
 
-        </Route>
-      </Routes>
-    </BrowserRouter>
 
-       */
   );
 }
 

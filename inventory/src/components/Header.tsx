@@ -1,11 +1,10 @@
 import React from 'react';
-import { NavLink } from "react-router-dom";
+// import { Link } from "react-router-dom";
 import './Header.css';
 import Logo from './Logo';
 
 
 function Header(){
-    // const [isMenuOpen, setIsMenuOpen] = useState(false);
 
     return (
         <header className="header">
@@ -19,12 +18,9 @@ function Header(){
                 <p>A Treasure Trove of Fruit</p>
             </div>
             <nav className='nav'>
-                {/*
-                <NavLink to='/home'>Home</NavLink>
-                <NavLink to='/products'>Products</NavLink>
-                <NavLink to='/about'>About</NavLink>
-                <NavLink to='/contact'>Contact</NavLink>
-*/}
+
+                {/*<Link to='/'>Home</Link>*/}
+                {/*<NavLink to='/products'>Products</NavLink>*/}
             </nav>
         </header>
     )
