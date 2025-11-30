@@ -1,6 +1,7 @@
 import React from 'react';
 import { NavLink } from "react-router-dom";
 import './Header.css';
+import Logo from './Logo';
 
 
 function Header(){
@@ -9,7 +10,7 @@ function Header(){
     return (
         <header className="header">
             <div className="logo-container">
-                <img src="/src/logo.svg" alt="A red apple logo."></img>
+                <Logo />
                 <span className = "brand=name">Grocery Store</span>
             </div>
             <nav className='nav'>

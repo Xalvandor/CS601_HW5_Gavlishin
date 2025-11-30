@@ -1,10 +1,83 @@
 [
   {
     "sku": "apple-01",
-    "name": "Apple",
+    "name": "Honey Crisp Apple",
     "qty": 20,
     "price": 1.99,
-    "description": "A honey crisp apple",
-    "image":
+    "description": "Crisp and sweet Honey Crisp apples",
+    "image": "https://www.honeycrisp.com/assets/images/honeycrisp/honeycrispcat/honeycrisp.jpg",
+    "alt": "A red honey crisp apple with yellowish streaks and dots"
+  },
+  {
+    "sku": "orange-02",
+    "name": "Cara Cara Orange",
+    "qty": 30,
+    "price": 3.99,
+    "description": "Juicy and sweet Cara Cara oranges",
+    "image": "https://www.engalls.com.au/wp-content/uploads/2020/09/Cara-Cara-Blood-Orange-e1644468220972-1024x1024.jpg",
+    "alt": "One whole orange, with a half slice and two quarter slices next to it."
+  },
+  {
+    "sku": "banana-03",
+    "name": "Banana",
+    "qty": 40,
+    "price": 0.89,
+    "description": "Sweet and but not overripe bananas",
+    "image": "https://www.publicdomainpictures.net/pictures/40000/velka/banana-1368111328MGo.jpg",
+    "alt": "Four yellow bananas with not a speck of brown on them."
+  },
+  {
+    "sku": "persimmon-04",
+    "name": "Fuyu Persimmon",
+    "qty": 15,
+    "price": 2.89,
+    "description": "Firm yet sweet Fuyu persimmons",
+    "image": "https://c1.staticflickr.com/5/4089/5092619745_88f21a0c0d_b.jpg",
+    "alt": "Two orange persimmons sitting next to each other."
+  },
+  {
+  "sku": "blueberries-05",
+  "name": "Blueberries",
+  "qty": 10,
+  "price": 4.99,
+  "description": "Juicy and tart blueberries",
+  "image": "https://live.staticflickr.com/7312/9254525480_2074aa6e42.jpg",
+  "alt": "A bunch of blueberries piled on top of each other"
+  },
+  {
+    "sku": "mango-06",
+    "name": "Yellow Mango",
+    "qty": 25,
+    "price": 2.49,
+    "description": "Sweet and soft yellow mangos",
+    "image": "https://c4.wallpaperflare.com/wallpaper/82/115/754/1280x800-fruit-mango-mango-wallpaper-preview.jpg",
+    "alt": "A bunch of yellow mangoes piled on top of each other"
+  },
+  {
+    "sku": "pineapple-07",
+    "name": "Pineapple",
+    "qty": 30,
+    "price": 3.49,
+    "description": "The kind that makes your tongue hurt",
+    "image": "https://www.publicdomainpictures.net/pictures/50000/velka/pineapple-isolated.jpg",
+    "alt": "A bunch of pineapples on top of each other"
+  },
+  {
+    "sku": "lemon-07",
+    "name": "Lemon",
+    "qty": 100,
+    "price": 0.49,
+    "description": "Bright, acidic lemons",
+    "image": "https://live.staticflickr.com/4102/4808604692_a9da0a9199_b.jpg",
+    "alt": "A bunch of yellow lemons on top of each other"
+  },
+  {
+    "sku": "peach-08",
+    "name": "Peach",
+    "qty": 200,
+    "price": 1.99,
+    "description": "Juicy and succulent",
+    "image": "https://c1.staticflickr.com/5/4101/4913425862_57b7e656d0_b.jpg",
+    "alt": "A bunch of ripe peaches on top of each other"
   }
 ]

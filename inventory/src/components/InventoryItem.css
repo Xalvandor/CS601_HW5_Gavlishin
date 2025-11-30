@@ -1,0 +1,10 @@
+.inventory-item {
+
+}
+
+.product-image {
+    max-height: 100px;
+
+    height: auto;
+    width: auto;
+}
