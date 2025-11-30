@@ -2,10 +2,24 @@
 
 }
 
-.logo-container {
+.nav {
 
 }
 
-.nav {
+.grocery-image-container {
 
+    height: 400px;
+    overflow: hidden;
+}
+
+.grocery-image {
+    width: 100%;
+    margin: -200px 0 0 0;
+}
+
+.home-content {
+    display: grid;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
 }
