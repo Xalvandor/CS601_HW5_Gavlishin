@@ -4,6 +4,7 @@ import Header from '../components/Header';
 import Footer from '../components/Footer';
 import './Layout.css';
 
+//copied from demo but not used in app
 const Layout = () => {
     return (
         <div className ="layout">

@@ -1,6 +1,7 @@
 import React from 'react';
 import './InventoryItem.css';
 
+
 interface Product {
     sku: string,
     name: string,
@@ -15,7 +16,7 @@ interface InventoryItemProps {
     product: Product;
 }
 
-//function InventoryItem(product:Product){
+//displays each inventory item
 const InventoryItem: React.FC<InventoryItemProps> = ({product})=>{
 
     return (
